@@ -1,0 +1,13 @@
+Conceptos de API - Ruta POST /reporte
+
+1. ¿Qué hace esta ruta?
+La ruta POST '/reporte' está diseñada para recibir información enviada desde el cliente (como un navegador o una aplicación móvil) hacia el servidor. Utiliza el método HTTP POST y lee el cuerpo de la solicitud en formato JSON ('req.body.mensaje') gracias al middleware 'express.json()'. Finalmente, responde al cliente con un objeto JSON que contiene el estado "Reporte recibido" junto con el mensaje original que fue enviado.
+
+2. ¿Para qué podría servir en una aplicación comunitaria?
+En una aplicación comunitaria, esta ruta es extremadamente útil para permitir que los miembros de la comunidad envíen reportes, quejas, sugerencias o alertas en tiempo real al servidor central. 
+
+Por ejemplo, podría servir para:
+- Reportar una emergencia local (como un corte de energía, caída de árboles o un bache en la vía).
+- Registrar una alerta de seguridad comunitaria para avisar a los vecinos.
+- Crear una solicitud de ayuda o reportar un objeto perdido dentro del vecindario.
+Al utilizar POST, podemos enviar grandes volúmenes de datos estructurados de forma segura y organizada sin exponerlos en la URL.

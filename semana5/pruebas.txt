@@ -1,0 +1,13 @@
+Resultados de las pruebas del servidor local:
+
+1. Ruta: http://localhost:3000
+   Ocurrencia: El servidor responde con el texto plano "Servidor activo".
+   Explicación: Esta es la ruta raíz ('/') que confirma que el servidor de Express está encendido, escuchando peticiones en el puerto 3000 y respondiendo de forma correcta.
+
+2. Ruta: http://localhost:3000/saludo
+   Ocurrencia: El servidor responde con el texto plano "Hola comunidad".
+   Explicación: Esta ruta ('/saludo') maneja una petición GET específica para dar la bienvenida a los usuarios, mostrando un mensaje estático y amigable de bienvenida.
+
+3. Ruta: http://localhost:3000/mensaje/juan
+   Ocurrencia: El servidor responde con el texto plano "Hola juan".
+   Explicación: Esta ruta ('/mensaje/:nombre') utiliza un parámetro de ruta dinámico (:nombre) que el servidor captura a través de 'req.params.nombre'. Al pasar 'juan' en la URL, el servidor lo lee de forma dinámica y responde saludando directamente a la persona por su nombre.

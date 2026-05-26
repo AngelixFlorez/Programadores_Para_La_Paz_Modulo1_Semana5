@@ -1,0 +1,9 @@
+Las APIs representan una herramienta fundamental para la organización digital de las comunidades, actúan como un canal
+estructurado y seguro para compartir información crítica en tiempo real. Al estandarizar el envío y la recepción de datos,
+las APIs permiten centralizar reportes de incidentes, alertas y avisos comunitarios de forma automática en un servidor central,
+evitando el caos y la saturación que suele ocurrir en redes sociales o grupos de chat tradicionales. Por ejemplo, mediante el
+uso de APIs, una alerta reportada por un vecino puede validarse y ser distribuida de manera instantánea a toda la comunidad a
+través de diferentes interfaces, como pantallas web, notificaciones móviles o incluso sistemas de mensajería integrados. Además,
+facilitan la interoperabilidad con servicios externos útiles, como estaciones meteorológicas o mapas de servicios públicos. Esto
+no solo optimiza los tiempos de respuesta ante emergencias, sino que promueve una gestión mucho más transparente, colaborativa y
+coordinada de los recursos locales, permitiendo que la información fluya sin barreras y con un orden óptimo.

@@ -1,0 +1,4 @@
+Pregunta 1: b. Una dirección que define cómo responde el servidor a una solicitud
+Pregunta 2: b. GET
+Pregunta 3: a. POST
+Pregunta 4: b. Interfaz que permite que sistemas o aplicaciones se comuniquen entre sí
